@@ -1,1 +1,1 @@
-Welcome to the dir1 wiki!
+Тестовая страница
